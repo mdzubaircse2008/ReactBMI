@@ -1,5 +1,7 @@
 # Ex06 BMI Calculator
-## Date: 
+## Date: 09/12/2026
+## Nmae: Mohammed Zubair R
+## Reg No: 212225040252
 
 ## AIM
 To develop a responsive and interactive Body Mass Index (BMI) Calculator using React that allows users to input their height and weight, and calculates their BMI to categorize their health status (e.g., Underweight, Normal, Overweight, Obese).
